@@ -104994,6 +104994,18 @@
     ]
   },
   {
+    "url": "https://jkartik.in",
+    "title": "Kartik Jain",
+    "desc": "Security engineer and backend developer in Mumbai, writing about systems I built, bugs I chased and what broke along the way.",
+    "city": "Mumbai, IN",
+    "feed": "https://jkartik.in/rss.xml",
+    "active_at": "2026-12-28T00:00:00Z",
+    "posts": 9,
+    "cadence": 18,
+    "github": "https://github.com/KartikJain14",
+    "x": "https://x.com/kartikjain1410"
+  },
+  {
     "url": "https://jlongster.com",
     "title": "James Long's Sketchbook",
     "desc": "Interactive WebGPU sketches by James Long: autumn leaves drifting through warm haze, and a glowing trefoil knot.",
